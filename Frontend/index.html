@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Identity Reconciliation — Bitespeed</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Identity Reconciliation</h1>
+
+    <form id="identify-form" class="form">
+      <label>
+        Email (optional)
+        <input id="email" type="email" placeholder="you@example.com" />
+      </label>
+
+      <label>
+        Phone number (optional)
+        <input id="phoneNumber" type="text" placeholder="1234567890" />
+      </label>
+
+      <div class="actions">
+        <button id="submit-btn" type="submit">Identify Contact</button>
+      </div>
+    </form>
+
+    <section id="result" class="result hidden" aria-live="polite">
+      <h2>Contact</h2>
+      <p><strong>Primary Contact ID:</strong> <span id="primaryId"></span></p>
+      <p><strong>Emails:</strong> <span id="emails"></span></p>
+      <p><strong>Phone Numbers:</strong> <span id="phones"></span></p>
+      <p><strong>Secondary Contact IDs:</strong> <span id="secondaries"></span></p>
+    </section>
+
+    <p id="status" class="status"></p>
+  </main>
+
+  <script type="module" src="./dist/main.js"></script>
+</body>
+</html>
